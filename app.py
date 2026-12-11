@@ -37,7 +37,7 @@ def add_thread_id(thread_id):
     if thread_id not in st.session_state["chat_threads"]: 
         st.session_state["chat_threads"].append(thread_id);
 
-st.title("Agentic Chatbot with Langgraph");
+st.title("Agentic Chatbot");
 
 st.sidebar.title("My Conversations");
 
